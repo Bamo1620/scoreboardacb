@@ -3,7 +3,19 @@
   "timezone": "Europe/Madrid",
   "refresh_minutes": 10,
   "teams": [
-    { "name": "Covirán Granada", "id": 144618 },
-    { "name": "Unicaja", "id": 135096 }
+    {
+      "name": "Covirán Granada",
+      "id": 144618,
+      "league": "Primera FEB",
+      "standings_page": "{season} Primera FEB",
+      "match": ["granada"]
+    },
+    {
+      "name": "Unicaja",
+      "id": 135096,
+      "league": "Liga ACB",
+      "standings_page": "{season} ACB season",
+      "match": ["unicaja"]
+    }
   ]
 }
