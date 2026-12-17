@@ -1,0 +1,11 @@
+{
+  "language": "es",
+  "timezone": "Europe/Madrid",
+  "league_id": 117,
+  "season": "auto",
+  "refresh_minutes": 10,
+  "teams": [
+    { "name": "Covirán Granada", "match": ["granada", "coviran"] },
+    { "name": "Unicaja", "match": ["unicaja"] }
+  ]
+}
