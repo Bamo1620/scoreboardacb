@@ -4,9 +4,23 @@
   "refresh_minutes": 10,
   "rotate": 90,
   "teams": [
-    { "name": "Covirán Granada", "id": 144618, "league": "Primera FEB",
-      "standings_page": "{season} Primera FEB", "match": ["granada"] },
-    { "name": "Unicaja", "id": 135096, "league": "Liga ACB",
-      "standings_page": "{season} ACB season", "match": ["unicaja"] }
+    {
+      "name": "Covirán Granada",
+      "id": 144618,
+      "league": "Primera FEB",
+      "standings_page": "{season} Primera FEB",
+      "match": [
+        "granada"
+      ]
+    },
+    {
+      "name": "Unicaja",
+      "id": 135096,
+      "league": "Liga ACB",
+      "standings_page": "{season} ACB season",
+      "match": [
+        "unicaja"
+      ]
+    }
   ]
 }
